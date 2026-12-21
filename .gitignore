@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller build output (attach dist/P2PShare-Setup.exe to a GitHub Release instead)
+build/
+dist/
+*.spec
+
+# Not published
+tests/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
