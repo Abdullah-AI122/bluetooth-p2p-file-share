@@ -20,7 +20,7 @@ and follow the setup wizard. See [Installation](#installation) for details.
 **Option 2: Run from source (Python 3.10+)**
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Abdullah-AI122/bluetooth-p2p-file-share.git
 cd P2P_Network
 python main.py
 ```
