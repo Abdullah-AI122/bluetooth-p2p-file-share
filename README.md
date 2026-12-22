@@ -29,6 +29,32 @@ No additional packages are required. Open the app on both PCs, pair them with
 **Add a device**, then use **Send a file** on one PC and **Receive a file** on
 the other. See [Usage](#usage) for the full walkthrough.
 
+## How It Works
+- **Transport:** Raw Bluetooth sockets (RFCOMM) over Python standard library
+- **Discovery:** Sender publishes a file under a short sharing code
+- **Integrity:** Full-file SHA-256 checksum verification after transfer
+- **UI:** Tkinter desktop interface
+
+## Contributing
+Contributions are welcome! Please keep the project **standard-library only** (no external pip dependencies).
+
+1. Fork the repository and create a branch (`git checkout -b feature/your-feature`).
+2. Test your changes on two Windows PCs (or loopback if applicable).
+3. Open a Pull Request describing what changed and how you tested it.
+
+### Good First Contributions
+- [ ] Reconnect-and-resume support for dropped Bluetooth connections
+- [ ] Progress bar with transfer speed and ETA
+- [ ] Better error messages for pairing/timeout issues
+- [ ] Support for transferring multiple files / folders
+
+## Known Limitations
+- Windows only
+- Requires Bluetooth to be enabled and devices paired beforehand
+
+## License
+[MIT](LICENSE)
+
 ## Features
 
 - **Direct peer-to-peer transfer** over Bluetooth RFCOMM, with no server or cloud service involved.
